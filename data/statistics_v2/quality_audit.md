@@ -1,6 +1,6 @@
 # Prediction quality audit
 
-Generated: 2026-12-20T22:33:12.957747+00:00
+Generated: 2026-12-21T02:12:11.646956+00:00
 
 ## Directional accuracy
 
